@@ -1,0 +1,78 @@
+
+I would like to report suspected 3v3 rating manipulation, potential paid boosting, and coordinated win trading involving the following players in the Taiwan region. (TW region / TW reamls)
+Below, I will present a timeline explaining why I have reasonable grounds to suspect irregularities in these players’ activity records.
+
+※Report basic info
+Region：TW region
+Pvp Type: 3v3 arena
+Season：12.1 Season 2 
+Time：2026/9/19 ~ 2026/11/02  (GMT+8)
+TimeZone: GMT+8
+
+Reported Players:
+- 大腳老李-Silverwing Hold
+- 單身狗詛咒-World Tree
+- 莣蔇苨-Whisperwind
+- 地獄神父紅蓮-Quel'dorei
+- Ltno-Sundown Marsh
+- 可莉餅-World Tree
+- 薙草稻光-Hellscream
+- 滷奚隹雞隹-Sundown Marsh
+
+
+※Timeline
+
+Phase 1: September 19 – September 20: Suspicious MMR Increase and Potential Paid Boosting
+
+Based on the Check-PvP records, these players experienced an unusual increase in their 3v3 matchmaking rating (MMR), reaching over 2,000 within a relatively short period.
+I suspect that this rating increase may be related to 
+paid boosting services, potentially involving the online gaming service studio "童童網遊" and "琴川網遊".
+“童童網遊” (Tongtong) and “琴川網遊” (Qinchuan) are well-known gaming service providers in the TW region. They even advertise their services on several online shopping platforms, such as Taobao (淘寶).
+
+Supporting Check-PvP records: phase 1. 9/19~9/20 (image url)  
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26091922_26092001.jpg
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26092019_26092022.jpg
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26092022_26092101.jpg
+ 
+Phase 2: September 20 – October 28: Limited Activity and Little Further Rating Progress
+During this period, although there were occasional arena matches, their overall rating showed little meaningful improvement.
+This period is relevant because it separates the initial suspicious MMR increase from the subsequent concentrated arena activity described below.
+
+
+Phase 3: October 29 – November 1: Coordinated Matches and Achievement Farming
+Starting around October 29, these players began playing repeatedly with several familiar associates.
+Based on the Check-PvP records, their matches were heavily concentrated during late-night and early-morning hours, when overall 3v3 activity in the Taiwan region was relatively low.
+During these time periods, the participating teams appeared to be predominantly composed of this same group of players, repeatedly matching against one another.
+Furthermore, their win rates are noticeably close to 50%, strongly suggesting that the matches may have been deliberately arranged to allow both sides to increase their matchmaking ratings (MMR) together while distributing wins relatively evenly between the two teams.
+The activity appears consistent with coordinated match farming, potentially intended to accumulate arena match counts and obtain seasonal achievements.
+In particular, I am concerned that these activities may have been used to:
+- Repeatedly farm arena matches with familiar players.
+- Accumulate the 50-match requirement associated with seasonal rewards.
+- Obtain the 2,300+ rating and related seasonal Gladiator rewards, including the seasonal mount.
+
+Supporting Check-PvP records:  phase 3. 10/29~11/01 (image url) 
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26102919_26102922.jpg
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26102922_26103001.jpg
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26103022_26103101.jpg
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26103119_26103122.jpg
+- https://wow-tw-202601.github.io/wow_image/3v3_check_pvp_26110101_26110104.jpg
+
+When reviewing the Check-PvP records chronologically, there are several suspicious patterns:
+1. September 19–20: An unusually rapid MMR increase to over 2,000, potentially involving paid boosting services.
+2. September 20–October 28: Limited activity and little meaningful rating progression.
+3. October 29–November 1: A concentrated period of repeated matches with familiar associates during low-activity hours, potentially intended to farm match counts and seasonal achievements.
+
+The timing of the rating increases and concentrated match activity is particularly concerning.
+I understand that Check-PvP records alone cannot conclusively establish win trading or paid boosting. However, the overall pattern warrants further investigation using Blizzard's internal arena matchmaking records, match histories, and account activity data.
+I respectfully request that Blizzard investigate:
+- Whether these accounts participated in coordinated win trading or intentional matchmaking manipulation.
+- Whether paid boosting services or account sharing were involved.
+- Whether the repeated matches between these players and their associates were legitimate competitive matches or deliberately arranged to farm rating, match counts, and seasonal rewards.
+- Whether the resulting ratings and seasonal achievements were obtained through violations of Blizzard's competitive integrity policies.
+
+I hope Blizzard will thoroughly review these accounts and take appropriate action if any violations are confirmed.
+
+
+※Refer links
+童童網遊-Tongtong's shopping website (RMT studio)
+https://shop462825052.world.taobao.com/category.htm?spm=pc_detail.30350276.shop_block.dshopinfo.28637dd6X2AxZY&topIds=1077498538520

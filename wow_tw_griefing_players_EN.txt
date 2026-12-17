@@ -146,17 +146,20 @@ https://www.youtube.com/watch?v=JPqUeamHL0k
 
 
 
-</div></div><div style='margin-top:25px;font-weight:700'>📜Previous season History </div>
-<div style='margin-top: 0px;'>
+</div>
 
+<div style='margin-top:25px;font-weight:700'>📜Monopolizing the Season Rankings (solo) </div>
+<div style='margin-top: 0px;'>
 
 <div>
 
-The player community has compiled this Excel spreadsheet comparing rankings from recent seasons. 
-It reveals that the solo rankings are being maliciously monopolized by a few specific accounts. 
-Please investigate this matter and take disciplinary action.
 
-<a style='font-size: 16px;margin-top: 3px;display: inline-block; color:#666;' target='_blank' href='https://docs.google.com/spreadsheets/d/1_Tvev7OJ2CUg5DjqDJIlfa3t66yiN51Cvu1BqvX_9io/edit?usp=sharing'>
+<div style='white-space: break-spaces;'>The player community has compiled this Excel spreadsheet comparing rankings from recent seasons. 
+It reveals that the solo rankings are being maliciously monopolized by a few specific accounts. 
+Please investigate this matter and take disciplinary action.</div>
+
+
+<a style='font-size: 16px;margin-top: 5px;display: inline-block;' target='_blank' href='https://docs.google.com/spreadsheets/d/1_Tvev7OJ2CUg5DjqDJIlfa3t66yiN51Cvu1BqvX_9io/edit?usp=sharing'>
 https://docs.google.com/spreadsheets/d/1_Tvev7OJ2CUg5DjqDJIlfa3t66yiN51Cvu1BqvX_9io/edit?usp=sharing
 </a>
 

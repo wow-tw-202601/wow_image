@@ -4,7 +4,7 @@
 
 <title>魔獸世界-台服PvP異常玩家</title>
 <meta property="og:title" content="魔獸世界-台服PvP異常玩家名單">
-<meta property="og:description" content="PvP異常/脫裝玩家名單 2026-12-19更新">
+<meta property="og:description" content="PvP異常/脫裝玩家名單 2026-12-20更新">
 <meta property="og:image" content="https://p2.bahamut.com.tw/S/ACG/c/56/0000005656.JPG">
 <meta property="og:type" content="website">
 
@@ -87,7 +87,7 @@
         }
     </style>
 </head>
-<body><div class='page'><div>⏱️資料最後更新時間: 2026-12-19</div>
+<body><div class='page'><div>⏱️資料最後更新時間: 2026-12-20</div>
 <div>本季有出現在排行榜的可疑玩家，分數顏色<span style='color:#BBB'>淡灰色 </span>代表是上一季分數</div><div>若遇到名單的玩家。建議大家錄影整場戰鬥、保護自身權益</div>
 
 <div class='my-line-height'><div style='margin-top:25px;font-weight:700'>📸 影片紀錄</div><div>
@@ -205,7 +205,7 @@ https://www.youtube.com/watch?v=JPqUeamHL0k
 <div>2416 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/Zaevoker'>Zaevoker-語風</a></div>
 <div>2384 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/後撤步'>後撤步-語風</a></div>
 <div>2367 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/羽澈'>羽澈-語風</a></div>
-<div>2330 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/Zaegorn'>Zaegorn-語風</a></div>
+<div>2364 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/Zaegorn'>Zaegorn-語風</a></div>
 <div>2304 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/真一文字'>真一文字-語風</a></div>
 <div>1968 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/舞姬力一卜'>舞姬力一卜-語風</a></div>
 <div>1789 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/whisperwind/法師之尊'>法師之尊-語風</a></div>
@@ -342,7 +342,7 @@ https://www.youtube.com/watch?v=JPqUeamHL0k
 <div>2397 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/wrathbringer/搞心態別哭'>搞心態別哭-憤怒使者</a></div>
 <div>2387 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/wrathbringer/大隻馬救台服'>大隻馬救台服-憤怒使者</a></div>
 <div>2380 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/wrathbringer/腦殘罪'>腦殘罪-憤怒使者</a></div>
-<div>2271 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/order-of-the-cloud-serpent/雅波'>雅波-雲蛟衛</a></div>
+<div>2360 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/order-of-the-cloud-serpent/雅波'>雅波-雲蛟衛</a></div>
 <div>2040 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/spirestone/龍成華套掉了'>龍成華套掉了-尖石</a></div>
 <div>1802 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/wrathbringer/北爛山'>北爛山-憤怒使者</a></div>
 <div>1746 <a class='no-anchor' target='_blank' href='https://worldofwarcraft.blizzard.com/zh-tw/worldsoul/tw/armory/character/world-tree/小美蜜'>小美蜜-世界之樹</a></div>
